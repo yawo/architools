@@ -56,6 +56,8 @@ Tools for building, running, and managing AI agents.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [ruflo](https://github.com/ruvnet/ruflo) | The original agent harness — deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems | TypeScript |
+| [Orca](https://github.com/stablyai/orca) | Run a fleet of AI agents with your own subscription — desktop, mobile, remote runtime for Claude Code, Codex, Grok, and more | TypeScript |
 | [ZeroClaw](zeroclaw.md) | Fully autonomous AI personal assistant infrastructure | Rust |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | Local multi-agent cowork application for desktop collaboration | Various |
 | [browserbase skills](https://github.com/browserbase/skills) | Reusable browser automation skills for AI agents | Various |
@@ -146,6 +148,10 @@ Tools for building deterministic, repeatable AI coding workflows.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [harness2](https://github.com/google-research/harness2) | Plug-and-play framework for recursive agent harnessing in an open world — task-level and harnessing-level recursion with parallel/sequential modes | Python |
+| [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode for free (1.3B+ free tokens) with 12 supported harnesses and 61 providers | TypeScript |
+| [t3code](https://github.com/pingdotgg/t3code) | Open-source control plane for coding agents — run Claude Code, Codex, Cursor, OpenCode on your machine with desktop, web, and phone interface | TypeScript |
+| [open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient code review tool — hybrid deterministic pipelines + LLM Agent with line-level precision and built-in security rulesets | TypeScript |
 | [Get Sh*t Done (GSD)](https://github.com/gsd-build/get-shit-done) | Light-weight meta-prompting and spec-driven development system for Claude Code | Various |
 | [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | Breakthrough Method for Agile AI-Driven Development in JavaScript projects | JavaScript |
 | [Archon](https://github.com/coleam00/Archon) | The first open-source harness builder for AI coding to make AI coding deterministic | Python |
@@ -221,6 +227,7 @@ Tools for creating software architecture diagrams and visualizations.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [archify](https://github.com/tt-a1i/archify) | Agent skill for verifiable architecture, sequence, and data-flow diagrams in self-contained HTML | JavaScript |
 | [Architecture Diagram Generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG | TypeScript |
 | [D2](https://github.com/terrastruct/d2) | A modern diagram scripting language that turns text into diagrams | Go |
 | [D2 MCP](https://github.com/i2y/d2mcp) | An MCP server enabling D2 diagram generation and manipulation via Model Context Protocol | TypeScript |
@@ -270,6 +277,9 @@ Command-line tools and utilities for developers.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [gitlogue](https://github.com/unhappychoice/gitlogue) | Cinematic Git commit replay tool for the terminal — turn your Git history into a living, animated story with realistic typing and syntax highlighting | Rust |
+| [qlty](https://github.com/qltysh/qlty) | Code quality CLI for universal linting, auto-formatting, security scanning, and maintainability across 70+ tools for 40+ languages | Rust |
+| [mimic](https://github.com/littledivy/mimic) | Intercept any app traffic (mobile, web), extract auth credentials, and generate a Python client library from captured endpoints | Python |
 | [baml](https://github.com/BoundaryML/baml) | Domain-specific language for LLM functions with type safety and structured output | BAML |
 | [ccusage](https://ccusage.com/) | Fast local CLI tool for tracking token usage and costs across AI coding agents | TypeScript |
 | [Claudoscope](https://claudoscope.com) | Native macOS session viewer and cost analytics for Claude Code | Swift |
@@ -418,6 +428,7 @@ Servers and tools following the [Model Context Protocol](https://modelcontextpro
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated collection of MCP servers | Markdown |
 | [mcp-manager](https://github.com/shafiq-al-shaar/mcp-manager) | Desktop application to manage and monitor local MCP servers. | Various |
 | [mcp-router](https://github.com/shikun-ni/mcp-router) | Intelligent router for distributing requests across multiple MCP servers. | Python |
 | [mcp-shell](https://github.com/shroom-dev/mcp-shell) | MCP server enabling AI agents to execute shell commands in a restricted environment. | Rust |
@@ -469,6 +480,7 @@ Tools for managing AI memory and context across sessions.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [mem0](https://github.com/mem0ai/mem0) | The Memory Layer for AI Agents — drop-in memory infrastructure with persistent context across sessions, built for production | Python |
 | [LEANN](https://github.com/yichuan-w/LEANN) | Ultra-lightweight semantic search backend with massive storage savings | Various |
 | [OpenViking](https://github.com/volcengine/OpenViking) | Context database for AI Agents with filesystem management paradigm | Python |
 | [Claude Mem](https://github.com/thedotmack/claude-mem) | Claude Code plugin that captures, compresses, and injects coding session context | TypeScript |
@@ -539,6 +551,8 @@ Tools for retrieval-augmented generation and knowledge graph management.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [WeKnora](https://github.com/Tencent/WeKnora) | Open-source LLM knowledge platform: turn raw documents into queryable RAG, autonomous reasoning agent, and self-maintaining Wiki | Python |
+| [txtai](https://github.com/neuml/txtai) | All-in-one AI framework for semantic search, LLM orchestration, and language model workflows with embeddings database | Python |
 | [RAGFlow](ragflow.md) | Open-source RAG engine combining document understanding with Agent capabilities | Python |
 | [onyx-dot-app](https://github.com/onyx-dot-app/onyx) | Open-source enterprise AI platform for secure internal doc search and chat | TypeScript |
 | [LightRAG](https://github.com/hkuds/lightrag) | [EMNLP2025] Simple and Fast Retrieval-Augmented Generation in Python | Python |
@@ -619,6 +633,7 @@ Tools for design, prototyping, and UI/UX workflows.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [openui](https://github.com/thesysdev/openui) | Full-stack, framework-agnostic Generative UI framework with OpenUI Lang — a compact, streaming-first language for model-generated UI | TypeScript |
 | [GenCAD](https://github.com/ferdous-alam/GenCAD) | AI model that converts images or sketches into editable 3D CAD programs | Various |
 | [UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI skill providing design intelligence for building professional multi-platform UI/UX | Various |
 | [Open Codesign](https://opencoworkai.github.io/open-codesign/) | Open-source platform for collaborative design and co-creation projects | Web |
@@ -642,6 +657,8 @@ Tools for voice synthesis, audio AI, and speech processing.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [PersonaPlex](https://github.com/NVIDIA/personaplex) | Real-time, full-duplex speech-to-speech conversational model with persona control through text prompts and audio-based voice conditioning | Python |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Open-source, fully-local ElevenLabs alternative — voice cloning, design, dubbing, dictation, transcription & audiobooks in 646 languages | TypeScript |
 | [Smol Audio](https://github.com/Deep-unlearning/smol-audio) | Practical, Colab-friendly notebooks for fine-tuning and running audio AI models | Python |
 | [Voicebox](https://voicebox.sh/) | Voice AI platform offering advanced voice synthesis and related services | SaaS |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | Open-source voice AI toolkit for advanced frontier voice applications | Python |
@@ -665,6 +682,7 @@ Tools for AI-powered video generation and media creation.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents — drop raw footage, chat with Claude Code, get final.mp4 back with auto-cuts, color grading, and subtitles | Python |
 | [HeliosGen](https://github.com/SegFault42/HeliosGen) | Self-hosted generative AI platform for building image and video pipelines | TypeScript |
 | [Hyperframes](https://github.com/heygen-com/hyperframes) | Write HTML and render videos with a TypeScript framework built for AI agents | TypeScript |
 | [Claude Video](https://github.com/bradautomates/claude-video) | Give Claude the ability to watch any video. Downloads, extracts frames, transcribes, and analyzes. | Various |
@@ -794,6 +812,10 @@ Tools related to data & open data.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [simplified-technical-english](https://github.com/0xpili/simplified-technical-english) | Agent Skill that makes LLMs write in ASD-STE100 Simplified Technical English with rules, approved word list, and check tool | Python |
+| [anatomy](https://github.com/wheresryan22/anatomy) | Agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems in SVG, WebGL, and 3D | JavaScript |
+| [Agency Agents](https://github.com/msitarzewski/agency-agents) | Complete AI agency with specialized expert agents for diverse tasks — frontend wizards, Reddit ninjas, whimsy injectors, reality checkers | Markdown |
+| [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies (GCP, Gemini API, infrastructure, AI/ML) | Python |
 | [ai-omni-skills](https://github.com/moatazhamada/ai-omni-skills) | For AI enthusiasts who try every new tool and watch their skills fragment. One source of truth for AI agent skills (SKILL.md) + cross-tool sync toolkit: MCP server, shared instructions, and one-command wiring for Claude Code, Codex, Gemini, Kimi, Cursor, Kilocode, OpenCode. | JavaScript |
 | [skillhealth](https://github.com/mirko-pira/skillhealth) | Audit & observability for your agent skills — usage heat, doctor with fixes, relationship graph | Rust |
 | [skills-best-practices](https://github.com/mgechev/skills-best-practices) | Write professional-grade skills for agents, validate them using LLMs, and maintain a lean context window. | Python |
@@ -815,6 +837,7 @@ Tools related to data & open data.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [RuView](https://github.com/ruvnet/RuView) | Turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection without cameras or wearables | Python |
 | [supervision](supervision.md) | We write your reusable computer vision tools. 💜 | Python |
 
 ## Git & Version Control
@@ -837,6 +860,7 @@ Tools related to data & open data.
 
 | Tool | Description | Language |
 |------|-------------|----------|
+| [AirLLM](https://github.com/lyogavin/airllm) | Run 70B+ LLMs on a single 4GB GPU without quantization — Kimi K3 (2.8T) on <4GB, Qwen3.8-Flash-Next (125B) on 6GB, DeepSeek-V3 (671B) on ~12GB | Python |
 | [llm-d](https://github.com/llm-d/llm-d) | Achieve state of the art inference performance with modern accelerators on Kubernetes | Shell |
 | [lmcache](https://github.com/LMCache/LMCache) | LMCache: Supercharge Your LLM with the Fastest KV Cache Layer | Python |
 | [colibri](https://github.com/JustVugg/colibri) | Run GLM-5.2 (744B MoE) on a 25GB-RAM consumer machine — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦 | C |

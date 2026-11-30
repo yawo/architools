@@ -1,3 +1,20 @@
+## 2026-11-30
+- **22:16** — Added 20 new tools from newtools.md across 13 categories
+  - **Agent Skills**: simplified-technical-english, anatomy, Agency Agents, google/skills
+  - **AI Coding Assistants & Harnesses**: harness2, free-claude-code, t3code, open-code-review
+  - **Agent Runtimes & Frameworks**: ruflo, Orca
+  - **Computer Vision**: RuView
+  - **Developer Tools & CLI**: gitlogue, qlty, mimic
+  - **Diagramming & Architecture**: archify
+  - **LLM Inference & Compute**: AirLLM
+  - **Memory & Context Management**: mem0
+  - **Model Context Protocol (MCP)**: awesome-mcp-servers
+  - **RAG & Knowledge Graphs**: WeKnora, txtai, Unlimited-OCR
+  - **UI/UX & Design Tools**: openui
+  - **Video & Media Generation**: video-use
+  - **Voice & Audio AI**: PersonaPlex, VoiceStudio
+- **22:16** — Updated tooling/tools.md
+
 ## 2026-10-10
 - **13:24** — Added 21 new tools from newtools.md across 10 categories (helix-foundry, nao, laya, openrig, Octop, OpenIntelligentUI, typesafe-computer-use, e2e, waza, here.now, rea, graphjin, pg-jev, GraphJin)
 - **13:24** — Updated tooling/tools.md and index.md
