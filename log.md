@@ -1,4 +1,24 @@
 ## 2026-12-01
+- **XX:XX** — Added 40 new tools from newtools.md batch 4 across 20 categories
+  - **Academic & Research**: NCM, ASPIRE, SGS-SLAM, LoCoMo, openai/math, Latent Sparse Attention, PS5LM, Elephant-Goldfish Model
+  - **Agent Runtimes & Frameworks**: AI Decision System, Orb, OpenDuet, Agent Desktop, Switch, dsh-superagent, Run AI, AgentMesh, Agent Substrate, Mini Harness
+  - **Agent Skills**: social-media-research-skills, Scenario Labs Skills
+  - **Data & OSINT**: DigUp, social-media-research-skills
+  - **Developer Tools & CLI**: WorkOS CLI, handwired, GPU Unlock, Expo Exact, Ziggity, Kitesurf, Sakutto, bla, esf
+  - **LLM Inference & Compute**: DeepInfer, EAGLE-4, GPU Unlock, Latent Sparse Attention, DeepSeek Recipe
+  - **LLM Training & Education**: DIY-LLM, Awesome LLM Apps, learn-harness-engineering, Token Factory Cookbook
+  - **Model Context Protocol (MCP)**: Audio Studio MCP, Pomerado
+  - **Productivity & Workflow**: Pomerado, TV Detox, Second Brain OS, Terminal Mac
+  - **Security, Privacy & Pentesting**: Shirudo, OpenCyber, Bubblewrap
+  - **UI/UX & Design Tools**: Pixel Path, Web Ocean, CleanYourTV, AI Design Skills, LivLiv Player
+  - **Video & Media Generation**: Remotion, MoneyPrinterTurbo, ClaudeAnimationBase
+  - **Voice & Audio AI**: AudioCraft, Bark, SubVox, Audio Studio MCP
+  - **Web & App Frameworks**: JSON Render
+  - **Web Scraping & Automation**: MODSetter/SurfSense, Nightly OpenBot
+  - **Databases & Vector Stores**: FAISS
+- **XX:XX** — Updated tooling/tools.md
+
+## 2026-12-01
 - **XX:XX** — Added 32 new tools from newtools.md batch 3 across 15 categories
   - **Academic & Research**: RustGIS, NVIDIA Auto-Ontology Eval
   - **Agent Runtimes & Frameworks**: kagent, Rivet, AgentPilot, CompanyOS, exxperts, PipesHub
