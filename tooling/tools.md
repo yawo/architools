@@ -45,6 +45,8 @@ Tools for academic writing, research synthesis, and scientific document generati
 | [thesisai.io](https://www.thesisai.io/fr/) | AI platform for academic writing with accurate inline citations | SaaS |
 | [AutoScientists](https://github.com/mims-harvard/AutoScientists) | Self-organizing AI agent teams for long-running scientific experimentation | Python |
 | [OpenMed](https://github.com/maziyarpanahi/openmed) | Open-source medical AI models and datasets for healthcare research. | Various |
+| [GeoLibre](https://github.com/opengeos/GeoLibre) | Lightweight, cloud-native GIS platform for visualizing and analyzing geospatial data with 1,000+ in-browser WebAssembly geoprocessing tools. Runs everywhere: web, desktop, mobile, and Jupyter. | TypeScript |
+| [Google Artemis](https://github.com/google/artemis) | Natural-language Android automation achieving 99%+ success on AndroidWorld benchmark. Integrates with coding assistants via MCP. | Python |
 
 ---
 | [open-science](https://github.com/ai4s-research/open-science) | Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills. | TypeScript |
@@ -141,6 +143,8 @@ Tools for building, running, and managing AI agents.
 | [openrig](https://github.com/mvschwarz/openrig) | Build your own network of agents from Claude Code, Codex and Pi — persistent teams with roles, shared context and owned work | TypeScript |
 | [Octop](https://github.com/TencentCloud/Octop) | Self-hosted AI assistant — multi-user, multi-agent with expert library, connectors, and ACP integration | Python |
 | [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | Open-Source Generative UI Framework — answers you can interact with (3D, charts, tools, maps) | TypeScript |
+| [Agent Substrate](https://github.com/agent-substrate/substrate) | Security-hardened, zero-trust runtime for sandboxed agents with 10x higher density than containers. Supports microVMs and gVisor with sub-500ms resume operations. | Rust |
+| [Board](https://github.com/vercel/board) | Message board for teams and AI agents with channels, threads, and tasks. Lives in Vercel's API with no deployment needed. | TypeScript |
 
 ## AI Coding Assistants & Harnesses
 
@@ -207,6 +211,12 @@ Tools for building deterministic, repeatable AI coding workflows.
 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Plugin-based harness where everything is a plugin | TypeScript |
 | [Graft](https://github.com/trailhq/Graft) | Context layer for Claude Code, Cursor, Codex & Gemini — faster, cheaper, codebase-aware | TypeScript |
 | [Orca](https://github.com/stablyai/orca) | ADE for working with a fleet of parallel coding agents, on desktop, mobile, or remote | TypeScript |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary and polish system for coding agents with commands for critique, audit, and catching AI design slop. | TypeScript |
+| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Bug hunting and red-team skill bundle with 85 skills, 681 disclosed patterns across 24 vulnerability classes, plus enterprise attack matrices. | Markdown |
+| [Trail-Code](https://github.com/trailhq/Trail-Code) | Self-learning context layer for coding agents providing a code map and team learnings. 46% fewer tool calls, 60% less time on SWE-bench. | TypeScript |
+| [OpenCode](https://github.com/anomalyco/opencode) | The open-source AI coding agent with build and plan modes. | TypeScript |
+| [CodeKB](https://github.com/awslabs/codekb) | Cross-repository code understanding for autonomous software factories with semantic search, space overviews, and Agent Hopper. | Python |
+| [Microsoft Copilot SDK](https://github.com/microsoft/copilot-sdk) | Multi-platform SDK for integrating GitHub Copilot Agent runtime into apps. Available in Python, TypeScript, Go, .NET, Java, and Rust. | Various |
 
 ## Data & OSINT
 
@@ -544,6 +554,10 @@ Tools for enhancing productivity and workflow automation.
 | [Harper](https://github.com/automattic/harper) | Offline, privacy-first grammar checker — fast, open-source, Rust-powered. | Rust |
 | [human-review](https://github.com/petergyang/human-review) | Visual tool to comment on HTML/Markdown like a Google Doc and send feedback to your AI agent | JavaScript |
 | [plannotator](https://github.com/backnotprop/plannotator) | Annotate and review coding agent plans and diffs visually, share, and send feedback in one click | TypeScript |
+| [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 11 open-source plugins for Claude Cowork covering productivity, sales, support, product, marketing, legal, finance, data, and enterprise search. | Various |
+| [WordCraft](https://github.com/storytold/wordcraft) | Open-source word processor in pure Rust with ribbon interface, track changes, tables, charts, and .docx support. Native on all platforms and in browser. | Rust |
+| [DeckCraft](https://github.com/storytold/deckcraft) | Open-source presentation app in pure Rust for creating slide decks with themes, animations, and .pptx support. Runs natively and in browser. | Rust |
+| [GridCraft](https://github.com/storytold/gridcraft) | Open-source spreadsheet in pure Rust with 500+ functions, dynamic arrays, charts, and .xlsx support. Fast, familiar, and agent-native. | Rust |
 
 ## RAG & Knowledge Graphs
 
@@ -591,6 +605,10 @@ Tools for retrieval-augmented generation and knowledge graph management.
 | [xberg](https://github.com/xberg-io/xberg) | Polyglot document intelligence framework with a Rust core — extract text, metadata, images, and structured data from 101 formats plus code intelligence for 371 languages, with 15 language bindings, CLI, REST API, and MCP server. | Rust |
 | [LightOnOCR-2-1B](https://huggingface.co/lightonai/LightOnOCR-2-1B) | Open OCR foundation model (2.1B) for document understanding and conversion. | Model |
 | [docling-graph](https://github.com/docling-project/docling-graph) | Transforms unstructured documents into validated, queryable knowledge graphs | Python |
+| [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | All-in-one multimodal RAG framework with VLM-enhanced queries, end-to-end pipeline for text, images, tables, and equations. | Python |
+| [NVIDIA auto-ontology](https://github.com/NVIDIA/auto-ontology) | Build semantic reasoning layers over data with deterministic query generation, context retrieval, and explainable AI for LLM workflows. | Python |
+| [TrustGraph](https://github.com/trustgraph-ai/trustgraph) | Open-source hypergraph runtime for AI agents unifying knowledge, ontologies, business logic, and policies with W3C standards (RDF, OWL, SHACL). | Python |
+| [Graphicle](https://github.com/Graphicle-AI/graphicle) | Code graph and memory for coding agents in one Rust program. 10x faster than Graphify with sub-ms queries and automatic updates. | Rust |
 
 ## Security, Privacy & Pentesting
 
@@ -607,6 +625,7 @@ AI-powered security tools, PII anonymization, and penetration testing frameworks
 | [CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | Instant, concurrent, secure, lightweight sandbox for AI agents | Rust |
 | [Bumblebee](https://github.com/perplexityai/bumblebee) | Read-only developer endpoint scanner for checking exposure to known software supply-chain compromises | Go |
 | [blue-spec](blue-spec.md) | Toolkit for Security-Driven Hardening (SDH) designed to help AI agents profile systems and harden defenses. | TypeScript |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework from NSA with disassembly, decompilation, graphing, and scripting across multiple platforms. | Java |
 
 ---
 | [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0 | Python |
@@ -696,6 +715,7 @@ Tools for AI-powered video generation and media creation.
 | [LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) | Long video generation framework from Meituan. | Python |
 | [open-edit](https://github.com/veedstudio/open-edit) | The video editor you own, not rent — edit clips from your coding agent (Claude Code, Codex, Gemini); e.g. burn in stylized subtitles. | TypeScript |
 | [OpenMontage](OpenMontage.md) | Open-source agentic video production system with 12 pipelines and 100+ tools | Python |
+| [FilmCraft](https://github.com/storytold/filmcraft) | Professional non-linear video editor built in pure Rust with native support for macOS, Windows, Linux, and WebAssembly. Features complete color grading, audio mixing, and AI agent control. | Rust |
 
 ## Web & App Frameworks
 
@@ -832,6 +852,8 @@ Tools related to data & open data.
 | [unlazy](https://github.com/Leonxlnx/unlazy) | Anti-laziness skill using the Depth Tree method to multiply agent effort with task depth | JavaScript |
 | [skillshare](https://github.com/runkids/skillshare) | Sync agent skills across all AI CLI tools (Codex, Claude Code, OpenClaw) with one command | Go |
 | [waza](https://github.com/microsoft/waza) | CLI/Framework for Agent Skills — create, test, measure and improve skill quality and effectiveness | Go |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for designers and engineers covering animations, design, gestures, and UI/UX best practices from Vercel and Linear experience. | TypeScript |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skill that gives coding agents taste: art direction, reference images, browser checks, and design system enforcement to avoid generic AI pages. | JavaScript |
 
 ## Computer Vision
 
@@ -870,6 +892,9 @@ Tools related to data & open data.
 | [ODS](https://github.com/Osmantic/ODS) | Turn your PC, Mac, or Linux box into an AI server — LLM inference, chat UI, voice, agents, workflows, RAG, and image generation. | Python |
 | [LocalAI](https://github.com/mudler/LocalAI) | The open-source AI engine — run any model (LLMs, vision, voice, image, video) on any hardware, no GPU required. | Go |
 | [gigatoken](https://github.com/marcelroed/gigatoken) | Language model tokenization at GB/s. | Rust |
+| [OpenViking](https://github.com/volcengine/OpenViking) | Context database for AI agents with filesystem paradigm. Unifies agent memory, knowledge RAG, and skills with viking:// URIs. | Python |
+| [Kumo Engine](https://github.com/NVIDIA/kumo-engine) | Accelerator for context generation over structured data. Scales beyond memory, trains models directly on relational data. | Python |
+| [Pydantic Monty](https://github.com/pydantic/monty) | Secure Python sandbox in Rust for running AI-generated code with <1ms latency. No network, filesystem, or environment access. | Rust |
 
 ## Time Series & Tabular Models
 

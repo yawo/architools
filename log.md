@@ -1,4 +1,17 @@
 ## 2026-11-30
+- **23:30** — Added 25 new tools from newtools.md batch 2 across 10 categories
+  - **Academic & Research**: GeoLibre, Google Artemis
+  - **Agent Runtimes & Frameworks**: Agent Substrate, Board (Vercel)
+  - **Agent Skills**: emilkowalski/skills, taste-skill
+  - **AI Coding Assistants & Harnesses**: Impeccable, Claude-BugHunter, Trail-Code, OpenCode, CodeKB, Microsoft Copilot SDK
+  - **LLM Inference & Compute**: OpenViking, Kumo Engine, Pydantic Monty
+  - **Productivity & Workflow**: knowledge-work-plugins, WordCraft, DeckCraft, GridCraft
+  - **RAG & Knowledge Graphs**: RAG-Anything, NVIDIA auto-ontology, TrustGraph, Graphicle
+  - **Security, Privacy & Pentesting**: Ghidra
+  - **UI/UX & Design Tools**: Graphicle (visual UI)
+  - **Video & Media Generation**: FilmCraft
+- **23:30** — Updated tooling/tools.md
+
 - **22:16** — Added 20 new tools from newtools.md across 13 categories
   - **Agent Skills**: simplified-technical-english, anatomy, Agency Agents, google/skills
   - **AI Coding Assistants & Harnesses**: harness2, free-claude-code, t3code, open-code-review
