@@ -145,6 +145,12 @@ Tools for building, running, and managing AI agents.
 | [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) | Open-Source Generative UI Framework — answers you can interact with (3D, charts, tools, maps) | TypeScript |
 | [Agent Substrate](https://github.com/agent-substrate/substrate) | Security-hardened, zero-trust runtime for sandboxed agents with 10x higher density than containers. Supports microVMs and gVisor with sub-500ms resume operations. | Rust |
 | [Board](https://github.com/vercel/board) | Message board for teams and AI agents with channels, threads, and tasks. Lives in Vercel's API with no deployment needed. | TypeScript |
+| [kagent](https://github.com/kagent-dev/kagent) | Cloud-native Kubernetes framework for building, deploying, and managing AI agents with ADK (Go/Python), Codex, Claude, MCP tools, and observability. | Go |
+| [Rivet](https://github.com/rivet-dev/rivet) | Fast, high-density, scalable orchestrator for agentic workloads. 72 KB per Actor, 4.99ms p99 cold starts, built on S3 at SSD speeds. One Actor per agent/user/session. | TypeScript |
+| [AgentPilot](https://github.com/HKUDS/AgentPilot) | 9B strategy model guides agent's next move. Better decisions, fewer wasted tokens. Online policy learning + agent workspaces for algorithm dev, research, computer use. | Python |
+| [CompanyOS](https://github.com/kortix-ai/CompanyOS) | Open-source operating system for AI-native companies. Connect data sources, orchestrate agents, ship custom pi-based agents from one git repo. Event-driven, multiplayer, any model. | TypeScript |
+| [exxperts](https://github.com/EXXETA/exxperts) | Free, open-source desktop AI app that shows you what it would remember before saving. One room per project, sign in with ChatGPT/Claude/Copilot. | TypeScript |
+| [PipesHub](https://github.com/pipeshub-ai/pipeshub-ai) | Open-source context layer for AI agents and enterprise search. Permission-aware search across 30+ sources (Slack, Drive, Jira, GitHub, M365) for agents via MCP/SDKs. | TypeScript |
 
 ## AI Coding Assistants & Harnesses
 
@@ -258,6 +264,7 @@ Tools for creating software architecture diagrams and visualizations.
 | [Claude Code Flow Visualizer](https://github.com/oyekamal/claude-code-flow-visualizer) | A 100% client-side tool that parses Claude Code configurations (agents, skills, hooks, MCP servers) and renders them as an interactive flow graph for debugging and architectural review. | JavaScript |
 | [Flint](https://github.com/microsoft/flint-chart) | A visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs. | TypeScript |
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 38 editorial diagram types for Claude Code, Codex, and Pi as self-contained HTML + SVG | HTML |
+| [Plannotator](https://github.com/backnotprop/plannotator) | The workspace to stay in the loop with agents — shape, decide, plan, annotate, review code, share with team. Inbox surface, artifacts, code review in browser. | TypeScript |
 | [archify](https://github.com/tt-a1i/archify) | Agent skill for verifiable architecture, sequence, and data-flow diagrams in self-contained HTML | JavaScript |
 
 ## Databases & Vector Stores
@@ -280,6 +287,7 @@ Specialized databases for AI applications and vector storage.
 | [pgbot](https://github.com/pgrundev/pgbot) | Postgres intelligence for AI agents and apps | Go |
 | [pg-jev](https://github.com/realZachi/pg-jev) | Ask your Postgres tables questions in plain language — PostgreSQL extension powered by TypeSafe's Jev | Rust |
 | [GraphJin](https://github.com/dosco/graphjin) | One governed graph for AI agents — GraphQL + MCP over your databases, files, APIs, and code | Go |
+| [Relate](https://github.com/relatedb/relate) | Embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. | Rust |
 
 ## Developer Tools & CLI
 
@@ -322,6 +330,9 @@ Command-line tools and utilities for developers.
 | [langfuse](https://github.com/langfuse/langfuse) | Open-source LLM engineering platform for observability, evaluation, and prompt management. | TypeScript/Python |
 | [testcontainers](https://testcontainers.com/) | Library for providing throwaway docker containers for integration testing. | Java |
 | [k3d](https://k3d.io/) | Lightweight CLI wrapper to run k3s (minimal Kubernetes distribution) inside Docker containers. | Go |
+| [AWS Emulator](https://github.com/aws/aws-emulator) | Local emulator of AWS APIs for testing without AWS account. No graphical interface, works with AWS CLI/SDKs. | Rust |
+| [Arnis](https://github.com/louis-e/arnis) | Generate any real-world location in Minecraft with high detail. Processes OpenStreetMap and elevation data. | Rust |
+| [cogit](https://github.com/erensrtky/cogit) | Git for the intent behind agent-written code. Records what agents decided and why, links every commit to the thought. | TypeScript |
 
 ---
 | [claude-pulse](https://github.com/nikitadoudikov/claude-pulse) | Local, zero-dependency dashboard for Claude Code: live token usage and context, lost-session recovery, full-text search, and approve tool calls from your phone. | JavaScript |
@@ -413,6 +424,7 @@ Tools for managing, routing, and optimizing LLM API calls.
 | [outlines](https://github.com/dottxt-ai/outlines) | Structured outputs for LLMs. | Python |
 | [TOON](https://github.com/toon-format/toon) | Token-Oriented Object Notation — compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, and benchmarks. | TypeScript |
 | [OmniRoute](https://github.com/diegosouzapw/OmniRoute) | Free MIT AI gateway — one endpoint, 350+ providers, 1200+ models, quota-aware auto-fallback | TypeScript |
+| [Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) | Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility. | Rust |
 
 ## Infrastructure & Eventing
 
@@ -483,6 +495,8 @@ Servers and tools following the [Model Context Protocol](https://modelcontextpro
 | [OpenConnector](https://github.com/oomol-lab/open-connector) | Open-source auth gateway connecting 1,000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI — an open-source alternative to Composio. | TypeScript |
 | [minirag-mcp](https://github.com/sfrangulov/minirag-mcp) | Local-first RAG MCP server with hybrid search (semantic + BM25) over your own documents | Python |
 | [GraphJin](https://github.com/dosco/graphjin) | One governed graph for AI agents — GraphQL + MCP over your databases, files, APIs, and code | Go |
+| [FastMCP](https://github.com/PrefectHQ/fastmcp) | 🚀 Fast, Pythonic way to build MCP servers and clients. Full MCP application framework for servers, clients, and interactive apps. | Python |
+| [auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | NVIDIA Auto Ontology's semantic layer as MCP server. Ask databases and keep personal knowledge base with no LLM API key needed. | Python |
 
 ## Memory & Context Management
 
@@ -645,6 +659,8 @@ AI-powered security tools, PII anonymization, and penetration testing frameworks
 | [SynthID Text](https://github.com/google-deepmind/synthid-text) | Google DeepMind's text watermarking toolkit for identifying AI-generated content | Python |
 | [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Privacy-first app that strips AI watermarks from content you own | Python |
 | [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents — from app behavior down to native binaries, via MCP | TypeScript |
+| [airgap-re](https://github.com/NEO849/airgap-re) | Security-first reverse-engineering MCP server for untrusted binaries analyzed in no-network bubblewrap chamber. Never executed, isolation proven in CI. | Python |
+| [Stroq](https://github.com/AGGIB/Stroq) | Find known secrets in AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks. Open source, no telemetry. | TypeScript |
 
 ## UI/UX & Design Tools
 
@@ -759,6 +775,8 @@ Tools for web scraping, crawling, and browser automation.
 | [nanobrowser](https://github.com/nanobrowser/nanobrowser) | Open-source Chrome extension for AI-powered web automation with multi-agent workflows (BYOK) | TypeScript |
 | [hister](https://github.com/asciimoo/hister) | Your own self-hosted search engine | Go |
 | [typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | Computer use for ~$0.0002/step: OCR the screen, classify next action with TypeSafe, click. macOS. | Python |
+| [browser-use](https://github.com/browser-use/browser-use) | Open-source browser agent infrastructure. Give it a task and the model does it in a real browser by writing Python. One persistent REPL, Chrome DevTools Protocol (CDP). | Python |
+| [claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks, local SEO, e-commerce. | TypeScript |
 
 ## French Admin & Finance Skills
 
@@ -787,6 +805,8 @@ Tools related to llm training & education.
 | Tool | Description | Language |
 |------|-------------|----------|
 | [LLM From Scratch](https://github.com/angelos-p/llm-from-scratch) | Train Your Own LLM From Scratch. A hands-on workshop building a small GPT model from tokenizer to text generation. | Python |
+| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Keep your coding agent up to date with the latest web best practices. Skills embedding web platform expertise from Chrome, Edge, Firefox, and MDN teams. | TypeScript |
+| [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Multi-tier framework for evaluating AI agent skills with quality gates, security scanning, harness compatibility checks, and live agent evaluation. | Python |
 
 ---
 | [awesome-evals](https://github.com/benchflow-ai/awesome-evals) | A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow. | Various |
@@ -813,6 +833,8 @@ Tools related to data & open data.
 | Tool | Description | Language |
 |------|-------------|----------|
 | [DataGouv MCP](https://github.com/datagouv/datagouv-mcp) | Official data.gouv.fr MCP server for searching, exploring, and analyzing French open datasets via AI chatbots. | Various |
+| [PMTiles](https://github.com/protomaps/PMTiles) | Single-file archive format for tiled data. Host on commodity storage (S3) for low-cost, zero-maintenance map applications. | Go |
+| [GraphHopper](https://github.com/graphhopper/graphhopper) | Open source routing engine for OpenStreetMap. Java library or standalone web server for distance, time, turn-by-turn instructions. | Java |
 
 ---
 
@@ -903,4 +925,26 @@ Tools related to data & open data.
 | [tabfm](https://github.com/google-research/tabfm) | TabFM (Tabular Foundation Model) — a scikit-learn compatible model for zero-shot classification and regression on tabular datasets via in-context learning. | Python |
 | [timesfm](timesfm.md) | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | Python |
 
-*Last updated: 2026-08-10*
+| [OmniJev/Flide](https://github.com/OmniJev/Flide) | Fast, lightweight development environment for AI agents with hot reload and inline debugging | TypeScript |
+
+---
+
+## Academic & Research
+
+Tools for academic writing, research synthesis, and scientific document generation.
+
+| Tool | Description | Language |
+|------|-------------|----------|
+| [thesisai.io](https://www.thesisai.io/fr/) | AI platform for academic writing with accurate inline citations | SaaS |
+| [AutoScientists](https://github.com/mims-harvard/AutoScientists) | Self-organizing AI agent teams for long-running scientific experimentation | Python |
+| [OpenMed](https://github.com/maziyarpanahi/openmed) | Open-source medical AI models and datasets for healthcare research. | Various |
+| [GeoLibre](https://github.com/opengeos/GeoLibre) | Lightweight, cloud-native GIS platform for visualizing and analyzing geospatial data with 1,000+ in-browser WebAssembly geoprocessing tools. Runs everywhere: web, desktop, mobile, and Jupyter. | TypeScript |
+| [Google Artemis](https://github.com/google/artemis) | Natural-language Android automation achieving 99%+ success on AndroidWorld benchmark. Integrates with coding assistants via MCP. | Python |
+| [RustGIS](https://github.com/opengeos/RustGIS) | Fast, free, open-source GIS in pure Rust for mapping, analyzing, and sharing geospatial data. Runs native on Windows, macOS, Linux, and in browser via WebAssembly. 1,000+ GeoLibre tools built in. | Rust |
+| [NVIDIA Auto-Ontology Eval](https://github.com/NVIDIA/auto-ontology-eval) | LLM-powered Text-to-SQL evaluation toolkit: schema ingestion, retrieval eval, and standalone SQL judge/re-scorer for measuring Auto-Ontology ontology improvements. | Python |
+
+---
+| [open-science](https://github.com/ai4s-research/open-science) | Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills. | TypeScript |
+| [OpenResearch](https://openresearch.sh/) | Run ML experiments effortlessly — an alphaXiv project for streamlining research workflows. | SaaS |
+
+*Last updated: 2026-12-01*

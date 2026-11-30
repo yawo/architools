@@ -1,3 +1,22 @@
+## 2026-12-01
+- **XX:XX** — Added 32 new tools from newtools.md batch 3 across 15 categories
+  - **Academic & Research**: RustGIS, NVIDIA Auto-Ontology Eval
+  - **Agent Runtimes & Frameworks**: kagent, Rivet, AgentPilot, CompanyOS, exxperts, PipesHub
+  - **AI Coding Assistants & Harnesses**: devvm, AxiomCodeGraph, AI-DLC Workflows
+  - **Data & Open Data**: PMTiles, GraphHopper
+  - **Databases & Vector Stores**: Relate
+  - **Developer Tools & CLI**: AWS Emulator, Arnis, cogit
+  - **Diagramming & Architecture**: Plannotator
+  - **LLM APIs & Routing**: Switchyard (NVIDIA-NeMo)
+  - **LLM Training & Education**: modern-web-guidance, NVIDIA SkillEvaluator
+  - **Memory & Context Management**: omoikane
+  - **Model Context Protocol (MCP)**: FastMCP, auto-ontology-mcp
+  - **RAG & Knowledge Graphs**: Omnigraph, iKnow, ontosmith
+  - **Security, Privacy & Pentesting**: airgap-re, Stroq
+  - **Voice & Audio AI**: PersonaPlex, VoiceStudio
+  - **Web Scraping & Automation**: browser-use, claude-seo
+- **XX:XX** — Updated tooling/tools.md
+
 ## 2026-11-30
 - **23:30** — Added 25 new tools from newtools.md batch 2 across 10 categories
   - **Academic & Research**: GeoLibre, Google Artemis
