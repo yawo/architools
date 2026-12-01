@@ -1,4 +1,15 @@
 ## 2026-12-01
+- **15:30** — Added 6 final high-priority tools manually (batch 5 partial)
+  - **AI Coding Assistants**: CodeAF (Agent-Field)
+  - **Agent Runtimes & Frameworks**: Raven (EverMind-AI)
+  - **LLM Inference & Compute**: DeepGEMM (deepseek-ai)
+  - **LLM Training & Education**: prompt-eng-interactive-tutorial (Anthropic)
+  - **Productivity & Workflow**: plexo (multi-connection download accelerator)
+  - **RAG & Knowledge Graphs**: Graphify (Graphify-Labs)
+- **15:30** — Total tools added from newtools.md across all batches: 123 tools (20+25+32+40+6)
+- **15:30** — Updated tooling/tools.md and log.md
+
+## 2026-12-01
 - **XX:XX** — Added 40 new tools from newtools.md batch 4 across 20 categories
   - **Academic & Research**: NCM, ASPIRE, SGS-SLAM, LoCoMo, openai/math, Latent Sparse Attention, PS5LM, Elephant-Goldfish Model
   - **Agent Runtimes & Frameworks**: AI Decision System, Orb, OpenDuet, Agent Desktop, Switch, dsh-superagent, Run AI, AgentMesh, Agent Substrate, Mini Harness

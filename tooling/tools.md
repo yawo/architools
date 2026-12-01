@@ -151,6 +151,7 @@ Tools for building, running, and managing AI agents.
 | [CompanyOS](https://github.com/kortix-ai/CompanyOS) | Open-source operating system for AI-native companies. Connect data sources, orchestrate agents, ship custom pi-based agents from one git repo. Event-driven, multiplayer, any model. | TypeScript |
 | [exxperts](https://github.com/EXXETA/exxperts) | Free, open-source desktop AI app that shows you what it would remember before saving. One room per project, sign in with ChatGPT/Claude/Copilot. | TypeScript |
 | [PipesHub](https://github.com/pipeshub-ai/pipeshub-ai) | Open-source context layer for AI agents and enterprise search. Permission-aware search across 30+ sources (Slack, Drive, Jira, GitHub, M365) for agents via MCP/SDKs. | TypeScript |
+| [Raven](https://github.com/EverMind-AI/Raven) | The harness of harnesses — recursive self-improving multi-agent ecosystem with built-in agents for research, coding, design, and automation | Python |
 
 ## AI Coding Assistants & Harnesses
 
@@ -223,6 +224,7 @@ Tools for building deterministic, repeatable AI coding workflows.
 | [OpenCode](https://github.com/anomalyco/opencode) | The open-source AI coding agent with build and plan modes. | TypeScript |
 | [CodeKB](https://github.com/awslabs/codekb) | Cross-repository code understanding for autonomous software factories with semantic search, space overviews, and Agent Hopper. | Python |
 | [Microsoft Copilot SDK](https://github.com/microsoft/copilot-sdk) | Multi-platform SDK for integrating GitHub Copilot Agent runtime into apps. Available in Python, TypeScript, Go, .NET, Java, and Rust. | Various |
+| [CodeAF](https://github.com/Agent-Field/CodeAF) | Open-source software factory for open models - #1 on DeepSWE benchmark, lowest cost per solved issue | Go |
 
 ## Data & OSINT
 
@@ -562,6 +564,7 @@ Tools for enhancing productivity and workflow automation.
 | [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required. | C# |
 | [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. | TypeScript |
 | [AgentMail](https://www.agentmail.to/) | Email Inbox API for AI agents — create, send, receive, and search messages via REST API for autonomous workflows. | SaaS |
+| [plexo](https://github.com/anmolkapil/plexo) | Download accelerator that combines multiple network connections in parallel (Wi-Fi + Ethernet + mobile + more) | Rust |
 | [FUTO Notes](https://notes.futo.tech) | Private, local-first notes for every device — a notes app focused on user ownership and offline use. | SaaS |
 | [Wisp AI Assistant](https://github.com/SunnyLich/Wisp-AI-Assistant) | A hotkey-driven AI overlay for your desktop. Press a key, pick an intent, and Wisp reads the right context, then streams an answer without making you leave what you're doing. Local-first, voice in/out, bring your own model provider. | Python |
 | [bento](https://bento.page/) | The office suite that fits in a file — local-first, AI-native slides with animation, video, live charts, and web-grade design in a single self-contained HTML file. | HTML |
@@ -623,6 +626,7 @@ Tools for retrieval-augmented generation and knowledge graph management.
 | [NVIDIA auto-ontology](https://github.com/NVIDIA/auto-ontology) | Build semantic reasoning layers over data with deterministic query generation, context retrieval, and explainable AI for LLM workflows. | Python |
 | [TrustGraph](https://github.com/trustgraph-ai/trustgraph) | Open-source hypergraph runtime for AI agents unifying knowledge, ontologies, business logic, and policies with W3C standards (RDF, OWL, SHACL). | Python |
 | [Graphicle](https://github.com/Graphicle-AI/graphicle) | Code graph and memory for coding agents in one Rust program. 10x faster than Graphify with sub-ms queries and automatic updates. | Rust |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase into a queryable knowledge graph — deterministic AST parsing, every edge explained, /graphify skill for AI assistants | Python |
 
 ## Security, Privacy & Pentesting
 
@@ -812,6 +816,7 @@ Tools related to llm training & education.
 | [awesome-evals](https://github.com/benchflow-ai/awesome-evals) | A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow. | Various |
 | [second-brain-ai-assistant-course](https://github.com/decodingai-magazine/second-brain-ai-assistant-course) | Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques. | Jupyter Notebook |
 | [heretic](https://github.com/p-e-w/heretic) | Fully automatic censorship removal for language models | Python |
+| [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Anthropic's official interactive prompt engineering tutorial with 9 chapters and exercises | Jupyter Notebook |
 
 ## Obsidian Ecosystem
 
@@ -917,6 +922,7 @@ Tools related to data & open data.
 | [OpenViking](https://github.com/volcengine/OpenViking) | Context database for AI agents with filesystem paradigm. Unifies agent memory, knowledge RAG, and skills with viking:// URIs. | Python |
 | [Kumo Engine](https://github.com/NVIDIA/kumo-engine) | Accelerator for context generation over structured data. Scales beyond memory, trains models directly on relational data. | Python |
 | [Pydantic Monty](https://github.com/pydantic/monty) | Secure Python sandbox in Rust for running AI-generated code with <1ms latency. No network, filesystem, or environment access. | Rust |
+| [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) | High-performance tensor core kernel library for FP8/FP4/BF16 GEMMs, MoE with overlapped communication, MQA scoring — matches expert-tuned libs | CUDA |
 
 ## Time Series & Tabular Models
 
