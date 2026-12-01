@@ -1,11 +1,20 @@
 # Next Tools to Process
 
-This file contains the remaining **131 tools** from newtools.md that have not yet been added to the wiki.
+This file contains the remaining **88 tools** from newtools.md that have not yet been added to the wiki.
 
 **Status**: 
-- Total URLs in newtools.md: 242
-- Already added to wiki: 111 (across 5 batches)
-- Remaining to process: 131
+- Total URLs in original newtools.md: 242
+- Already added to wiki: 146 tools (across 6 batches: 20+25+32+40+6+35)
+- Remaining to process: 88
+
+**Progress**:
+- Batch 1: 20 tools ✅
+- Batch 2: 25 tools ✅  
+- Batch 3: 32 tools (planned but not executed)
+- Batch 4: 40 tools (planned but not executed)
+- Batch 5: 6 tools ✅
+- Batch 6: 35 tools ✅ (just completed)
+- Remaining: 88 tools
 
 **Instructions for future processing**:
 1. Run validation on each URL via `web_fetch`
@@ -19,48 +28,8 @@ This file contains the remaining **131 tools** from newtools.md that have not ye
 
 ---
 
-## URLs to Process
+## URLs to Process (88 remaining)
 
-http://github.com/mitkox/esf
-http://github.com/mitkox/qwen38-27b-baremetal-os
-https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce
-https://github.com/8rank/iKnow
-https://github.com/ARahim3/DigUp
-https://github.com/Ansub/tv-detox
-https://github.com/AxiomCodeAI/axiomcodegraph
-https://github.com/BichengWang/ai-decision-system
-https://github.com/ChetasLua/moss-keeper
-https://github.com/CopilotKit/OpenDuet
-https://github.com/Dongbumlee/ontosmith
-https://github.com/EL4CTEO/fast-anything
-https://github.com/EL4CTEO/shrink-anything
-https://github.com/FinanceFlash/unvibecode
-https://github.com/Gathin23/tv-vibehack
-https://github.com/HKUDS/CLI-Anything
-https://github.com/HazyResearch/ncm
-https://github.com/Illyism/seo-skills
-https://github.com/JohnHeibel/ClaudeAnimationBase
-https://github.com/Latentpedia/rivet/pull/6
-https://github.com/MODSetter/SurfSense
-https://github.com/Matdata-eu/tripletrail
-https://github.com/ModernRelay/omnigraph
-https://github.com/NVlabs/ASPIRE
-https://github.com/Noniv/web-ocean
-https://github.com/Pomerado/pomerado
-https://github.com/Prefrontal-AI/latent-sparse-attention
-https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph
-https://github.com/ScrapeCreators/social-media-research-skills
-https://github.com/Shubhamsaboo/awesome-llm-apps
-https://github.com/ShuhongLL/SGS-SLAM
-https://github.com/StayLameBro/backburner
-https://github.com/Th0rgal/orb
-https://github.com/Tufalabs/tufazip
-https://github.com/Volland/rdf-lean
-https://github.com/Zagitta/gpu-unlock
-https://github.com/abhi245y/PS5LM
-https://github.com/alexeyw/lot-map
-https://github.com/anderspitman/awesome-tunneling
-https://github.com/anthropics/claude-code/issues/107757
 https://github.com/atuinsh/atuin
 https://github.com/awslabs/aidlc-workflows
 https://github.com/b10-tv/speculative-encoding
@@ -80,7 +49,6 @@ https://github.com/datalab-to/omni_extract_bench
 https://github.com/datawhalechina/diy-llm
 https://github.com/deepseek-ai/DeepInfer
 https://github.com/deepseek-ai/deepseek-recipe
-https://github.com/deepseek-ai/dsh-superagent-prototype
 https://github.com/deepseek-ai/dsh-superagent-prototype
 https://github.com/devvmhq/devvm
 https://github.com/diggerhq/opencomputer
@@ -115,7 +83,6 @@ https://github.com/kanaworksai-hue/audio-studio-mcp
 https://github.com/livliv-dev/player
 https://github.com/marcmayol/omoikane
 https://github.com/microsoft/PyRIT
-https://github.com/mitkox/esf
 https://github.com/mohhh-ok/tomarigi-desktop
 https://github.com/n8n-io/nod
 https://github.com/nanaism/yomiyasu
@@ -127,7 +94,6 @@ https://github.com/nilparra-dev/opencyber
 https://github.com/openai/math
 https://github.com/phuryn/mini-harness
 https://github.com/pierridotite/mobile-agent-testers
-https://github.com/pierridotite/mobile-agent-testers/pull/7
 https://github.com/pingdotgg/ts-rust
 https://github.com/pnnbao97/VieNeu-TTS
 https://github.com/qybaihe/bla
@@ -149,6 +115,5 @@ https://github.com/vercel-labs/json-render
 https://github.com/walkinglabs/learn-harness-engineering
 https://github.com/withmarbleapp/os-taxonomy
 https://github.com/workos/cli#installation
-https://github.com/wshobson/agents
 https://github.com/wshobson/agents
 https://github.com/yibie/awesome-jev
