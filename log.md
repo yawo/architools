@@ -1,4 +1,19 @@
 ## 2026-12-01
+- **22:16** — Added 35 new tools from next.md batch 6 across 12 categories
+  - **Academic & Research**: ncm (HazyResearch), ASPIRE (NVlabs), latent-sparse-attention (Prefrontal-AI)
+  - **Agent Runtimes & Frameworks**: OpenDuet (CopilotKit), orb (Th0rgal), awesome-llm-apps (Shubhamsaboo)
+  - **Agent Skills**: seo-skills (Illyism), social-media-research-skills (ScrapeCreators), iKnow (8rank)
+  - **Developer Tools & CLI**: DigUp, shrink-anything, fast-anything, unvibecode, lot-map, gpu-unlock, awesome-tunneling
+  - **Productivity & Workflow**: ai-decision-system, tv-detox, tv-vibehack, backburner, pomerado
+  - **Model Context Protocol (MCP)**: SurfSense (MODSetter)
+  - **Computer Vision**: SGS-SLAM (ShuhongLL)
+  - **Video & Media Generation**: moss-keeper, ClaudeAnimationBase, web-ocean
+  - **LLM Inference & Compute**: PS5LM, tufazip
+  - **Infrastructure & Eventing**: CLI-Anything (HKUDS)
+  - **RAG & Knowledge Graphs**: axiomcodegraph, ontosmith, PID-to-Knowledge-Graph, tripletrail, omnigraph, rdf-lean
+- **22:16** — Updated tooling/tools.md and log.md
+
+## 2026-12-01
 - **15:30** — Added 6 final high-priority tools manually (batch 5 partial)
   - **AI Coding Assistants**: CodeAF (Agent-Field)
   - **Agent Runtimes & Frameworks**: Raven (EverMind-AI)
