@@ -52,6 +52,9 @@ Tools for academic writing, research synthesis, and scientific document generati
 | [HazyResearch/ncm](https://github.com/HazyResearch/ncm) | Next Concept Modeling: coarse-to-fine parallel text generation with multiscale VQ tokenizer for 9-31× faster generation. | Python |
 | [NVlabs/ASPIRE](https://github.com/NVlabs/ASPIRE) | Agentic skill discovery for robotics with continual learning through skill refinement instead of gradient descent. | Python |
 | [Prefrontal-AI/latent-sparse-attention](https://github.com/Prefrontal-AI/latent-sparse-attention) | Subquadratic ultra-long context attention by clustering keys hierarchically in learned latent space. | Python |
+| [City2Graph](https://github.com/c2g-dev/city2graph) | Transform geospatial relations into spatial and heterogeneous graphs for GNN and urban analytics from GeoPandas to PyTorch Geometric. | Python |
+| [Omni Extract Bench](https://github.com/datalab-to/omni_extract_bench) | Consistent, fair benchmark for structured extraction systems with deterministic field-matching scorer. | Python |
+| [PaperOrchestra](https://github.com/google-research/paper-orchestra) | Multi-agent framework for automated AI research paper writing from raw materials to submission-ready LaTeX manuscripts. | Python |
 
 ## Agent Runtimes & Frameworks
 
@@ -156,6 +159,8 @@ Tools for building, running, and managing AI agents.
 | [CopilotKit/OpenDuet](https://github.com/CopilotKit/OpenDuet) | Proactive AI agent with its own computer that briefs you each morning and asks before acting on sensitive operations. | TypeScript |
 | [Th0rgal/orb](https://github.com/Th0rgal/orb) | Unified AI agent orchestrator connecting providers, machines, and harnesses with native desktop and Android clients. | Lean |
 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source AI agents, agent skills, and RAG apps with hand-built end-to-end templates. | Python |
+| [AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows) | AI-Driven Development Life Cycle adaptive workflow steering for AI coding agents across Claude Code, Codex, Cursor, and GitHub Copilot. | TypeScript |
+| [AgentCraft](https://github.com/blendi-remade/agentcraft) | Manage real AI coding agents inside a Minecraft studio with multi-agent workflows and git worktree isolation. | Java |
 
 ## AI Coding Assistants & Harnesses
 
@@ -229,6 +234,10 @@ Tools for building deterministic, repeatable AI coding workflows.
 | [CodeKB](https://github.com/awslabs/codekb) | Cross-repository code understanding for autonomous software factories with semantic search, space overviews, and Agent Hopper. | Python |
 | [Microsoft Copilot SDK](https://github.com/microsoft/copilot-sdk) | Multi-platform SDK for integrating GitHub Copilot Agent runtime into apps. Available in Python, TypeScript, Go, .NET, Java, and Rust. | Various |
 | [CodeAF](https://github.com/Agent-Field/CodeAF) | Open-source software factory for open models - #1 on DeepSWE benchmark, lowest cost per solved issue | Go |
+| [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | Proactive coding agent for GitHub repositories packaged as DeepSeek Harness bundle with autonomous work-item handling. | TypeScript |
+| [DevVM](https://github.com/devvmhq/devvm) | One isolated VM per project with project-specific toolchain, ready for coding agents with network tiers and git worktree safety. | Go |
+| [OpenComputer](https://github.com/diggerhq/opencomputer) | Open-source self-hostable Devin alternative with Slack integration, 3.3× faster than Devin in benchmarks. | TypeScript |
+| [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) | Plugin for designing and reviewing software with agents using context-rich drafting and fresh-eye review. | Various |
 
 ## Data & OSINT
 
@@ -381,10 +390,20 @@ Command-line tools and utilities for developers.
 | [alexeyw/lot-map](https://github.com/alexeyw/lot-map) | Live map beside Claude Code chat showing tool calls, model steps, hooks, and skills lighting up in real-time. | TypeScript |
 | [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | Remove NVIDIA's FP16/BF16/TF32 tensor core speed cap on GeForce 20/30/40 series cards for 2× AI throughput. | C |
 | [anderspitman/awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) | Curated list of ngrok alternatives and tunneling software with focus on self-hosting. | Markdown |
+| [AgentMon Live](https://github.com/codenotary/agentmon-live) | Done gate for Claude Code plus live session viewer for Claude Code, Codex, and Kiro Crew beside chat or in browser. | TypeScript |
+| [terminal-mac](https://github.com/govijr/terminal-mac) | Separate macOS desktop for computer-use agents viewed and controlled from terminal with MCP tools and inline graphics. | Swift |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | Migrate apps to Rust piece by piece while checking behavioral equivalence against the original at every step. | Rust |
+
+## Developer Utilities
+
+Developer utilities for enhanced productivity and code quality.
+
+| Tool | Description | Language |
+|------|-------------|----------|
+| [handwired](https://github.com/chenglou/handwired) | Turn regular JavaScript code into a fully differentiable neural net with no training required using matrix multiplication. | JavaScript |
+| [Handwritten2PDF](https://github.com/cometscome/handwritten2pdf) | Codex skill for transforming handwritten lecture notes and images into readable LaTeX/PDF teaching materials with figure verification. | Various |
 
 ## Finance & Trading
-
-AI-powered financial tools and trading platforms.
 
 | Tool | Description | Language |
 |------|-------------|----------|
@@ -457,6 +476,7 @@ Distributed messaging, event meshes, and backend infrastructure for AI systems.
 | [failproofai](https://github.com/FailproofAI/failproofai) | Observability and policy enforcement for AI agent harnesses with local dashboard | MDX |
 | [ScaleTail](https://github.com/tailscale-dev/ScaleTail) | Tailscale sidecar configurations for Docker services | Python |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Make any software agent-ready with generated CLIs for Pi, OpenClaw, nanobot, Cursor, and Claude Code. | Python |
+| [Run:ai](https://github.com/dsx-ai-factory/run-ai) | AI workload orchestration platform for Kubernetes with GPU scheduling, resource management, and multi-cluster control. | Go |
 
 ## Model Context Protocol (MCP)
 
@@ -512,6 +532,7 @@ Servers and tools following the [Model Context Protocol](https://modelcontextpro
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | 🚀 Fast, Pythonic way to build MCP servers and clients. Full MCP application framework for servers, clients, and interactive apps. | Python |
 | [auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | NVIDIA Auto Ontology's semantic layer as MCP server. Ask databases and keep personal knowledge base with no LLM API key needed. | Python |
 | [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | Air-gapped, private AI for confidential documents with NotebookLM-style agent that researches and edits locally. | TypeScript |
+| [Agent Mesh](https://github.com/google/agentmesh) | Private network for AI agents enabling tool/model publishing, discovery, and verified identity with direct peer connections. | Go |
 
 ## Memory & Context Management
 
@@ -593,6 +614,7 @@ Tools for enhancing productivity and workflow automation.
 | [Gathin23/tv-vibehack](https://github.com/Gathin23/cleanyourtv) | Debloat any Android or Google TV over Wi-Fi with AI-assisted bloatware removal and calm Apple TV-style home screen. | Shell |
 | [StayLameBro/backburner](https://github.com/StayLameBro/backburner) | Use your iPhone over USB-C to help your Mac run 27B models with faster prefill and extended context. | C |
 | [Pomerado/pomerado](https://github.com/Pomerado/pomerado) | Turn any website into an MCP integration your agent can rely on with natural language descriptions. | TypeScript |
+| [SellBird](https://github.com/ethanplusai/sellbird) | Open-source outreach platform running inside agents that finds companies, verifies emails, writes personal cold email, and handles replies. | TypeScript |
 
 ## RAG & Knowledge Graphs
 
@@ -651,6 +673,7 @@ Tools for retrieval-augmented generation and knowledge graph management.
 | [Matdata-eu/tripletrail](https://github.com/Matdata-eu/tripletrail) | RDF triple store with spatial routing and GeoSPARQL 1.1, built on Oxigraph as a drop-in Fuseki replacement. | Rust |
 | [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph) | Object-storage native graph database with branching, typed ontology, and unified vector/BM25/graph retrieval. | Rust |
 | [Volland/rdf-lean](https://github.com/Volland/rdf-lean) | Native RDF 1.1 model and entailment semantics in Lean 4 with verified certificate checker and Elpi search. | Lean |
+| [rete](https://github.com/caviri/rete) | Put an RDF graph in one file and query it with SPARQL over HTTP range requests without a database server. | Rust |
 
 ## Security, Privacy & Pentesting
 
@@ -779,6 +802,7 @@ Frameworks and platforms for building modern web applications and commerce.
 | [Univer](https://github.com/dream-num/univer) | Full-stack framework for creating and editing spreadsheets, word processors, and presentations on both web and server. | TypeScript |
 | [open-slide](https://github.com/1weiho/open-slide) | A slide framework built for agents | TypeScript |
 | [here.now](https://here.now/) | Instant static web hosting for agents — publish any file or folder to a live URL, no account needed | SaaS |
+| [Kitesurf](https://github.com/cloudflare/kitesurf) | Experimental browser engine running on Cloudflare Workers that parses HTML, applies CSS, runs JavaScript, and renders without Chrome. | Rust |
 
 ---
 
@@ -808,6 +832,8 @@ Tools for web scraping, crawling, and browser automation.
 | [typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | Computer use for ~$0.0002/step: OCR the screen, classify next action with TypeSafe, click. macOS. | Python |
 | [browser-use](https://github.com/browser-use/browser-use) | Open-source browser agent infrastructure. Give it a task and the model does it in a real browser by writing Python. One persistent REPL, Chrome DevTools Protocol (CDP). | Python |
 | [claude-seo](https://github.com/AgriciDaniel/claude-seo) | Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks, local SEO, e-commerce. | TypeScript |
+| [jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | Fastest browser agent with dynamic indexed action space using TypeSafe's Jev for sub-10s goal completion. | Python |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | Knowledge infrastructure connecting agents to the web with clean Markdown extraction and Alexandria data provider library. | TypeScript |
 
 ## French Admin & Finance Skills
 
@@ -844,6 +870,8 @@ Tools related to llm training & education.
 | [second-brain-ai-assistant-course](https://github.com/decodingai-magazine/second-brain-ai-assistant-course) | Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques. | Jupyter Notebook |
 | [heretic](https://github.com/p-e-w/heretic) | Fully automatic censorship removal for language models | Python |
 | [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Anthropic's official interactive prompt engineering tutorial with 9 chapters and exercises | Jupyter Notebook |
+| [DIY-LLM](https://github.com/datawhalechina/diy-llm) | Chinese localized LLM training course covering pre-training, tokenizer, Transformer, MoE, distributed training, and alignment with 6 code assignments. | Python |
+| [Ephyra](https://github.com/datadog-labs/ephyra) | Property-based testing library for the LLM era combining autoresearch hill-climbing with coverage-guided testing. | Rust |
 
 ## Obsidian Ecosystem
 
@@ -956,6 +984,10 @@ Tools related to data & open data.
 | [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) | High-performance tensor core kernel library for FP8/FP4/BF16 GEMMs, MoE with overlapped communication, MQA scoring — matches expert-tuned libs | CUDA |
 | [abhi245y/PS5LM](https://github.com/abhi245y/PS5LM) | Run any GGUF model natively on jailbroken PS5 using llama.cpp on the console's GPU with network API access. | C |
 | [Tufalabs/tufazip](https://github.com/Tufalabs/tufazip) | Lossless compression that shrinks 1 GB of Wikipedia to 105 MB using online Transformer with quantized offline prior. | Python |
+| [DeepSeek Ultrafast](https://github.com/basetenlabs/deepseek-ultrafast) | Ultra-fast inference engine for DeepSeek-V4.1-Flash supporting 1M context and multi-server KV cache sharing with 1,740+ tokens/s on 4×GB300. | Rust |
+| [Speculative Encoding](https://github.com/b10-tv/speculative-encoding) | Translate one LLM's document states into another LLM's KV cache with query-aware compression and 16-128× reduction. | Python |
+| [DeepInfer](https://github.com/deepseek-ai/DeepInfer) | High-performance, large-scale inference framework powering DeepSeek's production services with DSpark and confidence-scheduled verification. | Python |
+| [deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe) | Rust libraries and Python bindings for uniformly converting API requests into DeepSeek prompts with tool calls and structured outputs. | Rust |
 
 ## Time Series & Tabular Models
 

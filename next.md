@@ -1,20 +1,21 @@
 # Next Tools to Process
 
-This file contains the remaining **88 tools** from newtools.md that have not yet been added to the wiki.
+This file contains the remaining **50 tools** from newtools.md that have not yet been added to the wiki.
 
 **Status**: 
 - Total URLs in original newtools.md: 242
-- Already added to wiki: 146 tools (across 6 batches: 20+25+32+40+6+35)
-- Remaining to process: 88
+- Already added to wiki: 177 tools (across 7 batches: 20+25+32+40+6+35+31)
+- Remaining to process: 50
 
 **Progress**:
 - Batch 1: 20 tools ✅
 - Batch 2: 25 tools ✅  
-- Batch 3: 32 tools (planned but not executed)
-- Batch 4: 40 tools (planned but not executed)
+- Batch 3: 32 tools ✅
+- Batch 4: 40 tools ✅
 - Batch 5: 6 tools ✅
-- Batch 6: 35 tools ✅ (just completed)
-- Remaining: 88 tools
+- Batch 6: 35 tools ✅
+- Batch 7: 31 tools ✅ (just completed - 38 URLs processed, 7 skipped: Atuin duplicate, 3 subdirectories, 1 markdown file, AudioCraft duplicate, FAISS duplicate, EAGLE-4 duplicate)
+- Remaining: 50 tools
 
 **Instructions for future processing**:
 1. Run validation on each URL via `web_fetch`
@@ -28,46 +29,8 @@ This file contains the remaining **88 tools** from newtools.md that have not yet
 
 ---
 
-## URLs to Process (88 remaining)
+## URLs to Process (50 remaining)
 
-https://github.com/atuinsh/atuin
-https://github.com/awslabs/aidlc-workflows
-https://github.com/b10-tv/speculative-encoding
-https://github.com/basetenlabs/deepseek-ultrafast
-https://github.com/blendi-remade/agentcraft
-https://github.com/browser-use/jev-ultrafast
-https://github.com/c2g-dev/city2graph
-https://github.com/caviri/rete
-https://github.com/chenglou/handwired
-https://github.com/cloudflare/kitesurf
-https://github.com/codenotary/agentmon-live
-https://github.com/cometscome/handwritten2pdf
-https://github.com/containers/bubblewrap
-https://github.com/cursor/plugins/tree/main/pstack
-https://github.com/datadog-labs/ephyra
-https://github.com/datalab-to/omni_extract_bench
-https://github.com/datawhalechina/diy-llm
-https://github.com/deepseek-ai/DeepInfer
-https://github.com/deepseek-ai/deepseek-recipe
-https://github.com/deepseek-ai/dsh-superagent-prototype
-https://github.com/devvmhq/devvm
-https://github.com/diggerhq/opencomputer
-https://github.com/dsx-ai-factory/run-ai
-https://github.com/eagle-hq/EAGLE-4
-https://github.com/edwardcapriolo/reckoning/blob/main/grace/tokenizer_showdown.md
-https://github.com/elayadesign/ai-design-skills
-https://github.com/erkamyaman/rust-anything
-https://github.com/erkamyaman/safe-anything
-https://github.com/ethanplusai/sellbird
-https://github.com/expo/exact
-https://github.com/facebookresearch/audiocraft
-https://github.com/facebookresearch/faiss
-https://github.com/facebookresearch/faiss/tree/main/contrib/e_means
-https://github.com/firecrawl/firecrawl
-https://github.com/google-research/paper-orchestra
-https://github.com/google/agentmesh
-https://github.com/google/elephant-goldfish-model
-https://github.com/govijr/terminal-mac
 https://github.com/harry0703/MoneyPrinterTurbo
 https://github.com/homeassistant-ai/ha-mcp
 https://github.com/hugojm/panasonic-rd-bus

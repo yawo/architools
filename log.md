@@ -1,3 +1,24 @@
+## 2026-12-02
+- **00:54** — Added 31 new tools from next.md batch 7 across 15 categories (38 URLs processed, 7 skipped: duplicates/non-repos)
+  - **Academic & Research**: City2Graph, Omni Extract Bench, PaperOrchestra
+  - **Agent Runtimes & Frameworks**: AI-DLC Workflows, AgentCraft
+  - **AI Coding Assistants & Harnesses**: dsh-superagent-prototype, DevVM, OpenComputer, Elephant Goldfish Model
+  - **Developer Tools & CLI**: AgentMon Live, terminal-mac, rust-anything
+  - **Developer Utilities**: handwired, Handwritten2PDF
+  - **Infrastructure & Eventing**: Run:ai
+  - **LLM Inference & Compute**: DeepSeek Ultrafast, Speculative Encoding, DeepInfer, deepseek-recipe
+  - **LLM Training & Education**: DIY-LLM, Ephyra
+  - **Model Context Protocol (MCP)**: Agent Mesh
+  - **Productivity & Workflow**: SellBird
+  - **RAG & Knowledge Graphs**: rete
+  - **Security, Privacy & Pentesting**: Bubblewrap, safe-anything
+  - **UI/UX & Design Tools**: ai-design-skills, Exact
+  - **Web & App Frameworks**: Kitesurf
+  - **Web Scraping & Automation**: jev-ultrafast, Firecrawl
+- **00:54** — Total tools added from next.md: 177 tools (20+25+32+40+6+35+31 across 7 batches)
+- **00:54** — Remaining in next.md: 50 tools
+- **00:54** — Updated tooling/tools.md and log.md
+
 ## 2026-12-01
 - **22:16** — Added 35 new tools from next.md batch 6 across 12 categories
   - **Academic & Research**: ncm (HazyResearch), ASPIRE (NVlabs), latent-sparse-attention (Prefrontal-AI)
