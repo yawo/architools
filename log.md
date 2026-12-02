@@ -1,4 +1,27 @@
 ## 2026-12-02
+- **13:45** — Added 43 new tools from next.md batch 8 across 20 categories (50 URLs processed, 7 skipped: duplicates)
+  - **Academic & Research**: OpenAI Math
+  - **Agent Runtimes & Frameworks**: Humanbound, Mobile Agent Testers, Switch
+  - **Agent Skills**: Jane Street Agent Skills, Scenario Labs Skills, wshobson/agents
+  - **AI Coding Assistants & Harnesses**: learn-harness-engineering, ts-rust
+  - **Developer Tools & CLI**: Sakutto, WorkOS CLI, Ziggity
+  - **Infrastructure & Eventing**: Panasonic RD Bus
+  - **LLM Inference & Compute**: Unsloth
+  - **LLM Training & Education**: Token Factory Cookbook
+  - **Memory & Context Management**: omoikane
+  - **Model Context Protocol (MCP)**: Audio Studio MCP, Home Assistant MCP
+  - **Productivity & Workflow**: Tomarigi Desktop, Agent Desktop, Cua, Second Brain OS, OS Taxonomy
+  - **RAG & Knowledge Graphs**: SelfGraph
+  - **Security, Privacy & Pentesting**: BLA, OpenCyber, PyRIT, Shirudo
+  - **UI/UX & Design Tools**: Charakuru, Craft Anything, Image Blaster, JSON Render, LivLiv Player, Pixel Path, Yomiyasu
+  - **Video & Media Generation**: MoneyPrinterTurbo
+  - **Voice & Audio AI**: SubVox, VieNeu-TTS
+  - **Developer Utilities**: awesome-jev-tools, awesome-jev
+- **13:45** — Total tools added from next.md: 220 tools (20+25+32+40+6+35+31+43 across 8 batches)
+- **13:45** — Remaining in next.md: 0 tools
+- **13:45** — Updated tooling/tools.md and log.md
+
+## 2026-12-02
 - **00:54** — Added 31 new tools from next.md batch 7 across 15 categories (38 URLs processed, 7 skipped: duplicates/non-repos)
   - **Academic & Research**: City2Graph, Omni Extract Bench, PaperOrchestra
   - **Agent Runtimes & Frameworks**: AI-DLC Workflows, AgentCraft
