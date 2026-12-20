@@ -49,6 +49,7 @@ Tools for academic writing, research synthesis, and scientific document generati
 | [Google Artemis](https://github.com/google/artemis) | Natural-language Android automation achieving 99%+ success on AndroidWorld benchmark. Integrates with coding assistants via MCP. | Python |
 | [open-science](https://github.com/ai4s-research/open-science) | Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills. | TypeScript |
 | [OpenResearch](https://openresearch.sh/) | Run ML experiments effortlessly — an alphaXiv project for streamlining research workflows. | SaaS |
+| [GeoNeMo](https://github.com/NVIDIA/GeoNeMo) | Toolkit that turns general-purpose AI agents into geospatial agents with skills, knowledge, tools, and agent designs for geospatial data. | Python |
 | [HazyResearch/ncm](https://github.com/HazyResearch/ncm) | Next Concept Modeling: coarse-to-fine parallel text generation with multiscale VQ tokenizer for 9-31× faster generation. | Python |
 | [NVlabs/ASPIRE](https://github.com/NVlabs/ASPIRE) | Agentic skill discovery for robotics with continual learning through skill refinement instead of gradient descent. | Python |
 | [Prefrontal-AI/latent-sparse-attention](https://github.com/Prefrontal-AI/latent-sparse-attention) | Subquadratic ultra-long context attention by clustering keys hierarchically in learned latent space. | Python |
@@ -170,6 +171,7 @@ Tools for building, running, and managing AI agents.
 | [Humanbound](https://github.com/humanbound/humanbound) | Open-source adversarial testing engine for AI agents with multi-turn attacks and security scoring | Python |
 | [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | 20 AI testers on 20 different phones in parallel on GitHub free runners finding broken flows and accessibility bugs | JavaScript |
 | [Switch](https://github.com/sandbox-quantum/switch) | Multi-agent orchestration in Slack, Teams, Discord with self-hosted rooms and GitHub/Jira connectors | TypeScript |
+| [NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent — CLI computer-use agent for desktop, browser, and terminal workflows on isolated target machines. | Python |
 
 ## AI Coding Assistants & Harnesses
 
@@ -249,6 +251,8 @@ Tools for building deterministic, repeatable AI coding workflows.
 | [DevVM](https://github.com/devvmhq/devvm) | One isolated VM per project with project-specific toolchain, ready for coding agents with network tiers and git worktree safety. | Go |
 | [OpenComputer](https://github.com/diggerhq/opencomputer) | Open-source self-hostable Devin alternative with Slack integration, 3.3× faster than Devin in benchmarks. | TypeScript |
 | [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model) | Plugin for designing and reviewing software with agents using context-rich drafting and fresh-eye review. | Various |
+| [code-proof](https://github.com/facebookresearch/code-proof) | Agentic skill that finds bugs in real code with Lean 4 and proves their absence in C. | Lean |
+| [nanolize](https://github.com/NVlabs/nanolize) | Rewrites any existing repository into a compact nano repo while preserving every behavior you select; keeps agent-written code lean. | Python |
 
 ## Data & OSINT
 
@@ -314,6 +318,8 @@ Specialized databases for AI applications and vector storage.
 | [pg-jev](https://github.com/realZachi/pg-jev) | Ask your Postgres tables questions in plain language — PostgreSQL extension powered by TypeSafe's Jev | Rust |
 | [GraphJin](https://github.com/dosco/graphjin) | One governed graph for AI agents — GraphQL + MCP over your databases, files, APIs, and code | Go |
 | [Relate](https://github.com/relatedb/relate) | Embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. | Rust |
+| [Cube](https://github.com/cube-js/cube) | Open-source semantic layer for AI, BI, and embedded analytics. | Rust |
+| [Unity Catalog](https://github.com/unitycatalog/unitycatalog) | Open, multi-modal catalog for data and AI, with an ontology branch extending it for semantic knowledge organization. | Java |
 
 ## Developer Tools & CLI
 
@@ -407,6 +413,8 @@ Command-line tools and utilities for developers.
 | [AgentMon Live](https://github.com/codenotary/agentmon-live) | Done gate for Claude Code plus live session viewer for Claude Code, Codex, and Kiro Crew beside chat or in browser. | TypeScript |
 | [terminal-mac](https://github.com/govijr/terminal-mac) | Separate macOS desktop for computer-use agents viewed and controlled from terminal with MCP tools and inline graphics. | Swift |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | Migrate apps to Rust piece by piece while checking behavioral equivalence against the original at every step. | Rust |
+| [rscode](https://github.com/rokartur/rscode) | Visual Studio Code rebuilt in Rust. | Rust |
+| [WireMock](https://github.com/wiremock/wiremock) | Mock HTTP services for testing with flexible request matching and response stubbing. | Java |
 
 ## Developer Utilities
 
@@ -550,6 +558,8 @@ Servers and tools following the [Model Context Protocol](https://modelcontextpro
 | [Agent Mesh](https://github.com/google/agentmesh) | Private network for AI agents enabling tool/model publishing, discovery, and verified identity with direct peer connections. | Go |
 | [Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp) | Local AI music generation with vocals, BGM and sound effects using YuE2 and Stable Audio 3 | Python |
 | [Home Assistant MCP](https://github.com/homeassistant-ai/ha-mcp) | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants | Python |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana) | MCP server for Grafana enabling AI assistants to query and explore dashboards, datasources, and incidents. | Go |
+| [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin to control Blender 3D with any LLM of your choice. | Python |
 
 ## Memory & Context Management
 
@@ -638,6 +648,8 @@ Tools for enhancing productivity and workflow automation.
 | [StayLameBro/backburner](https://github.com/StayLameBro/backburner) | Use your iPhone over USB-C to help your Mac run 27B models with faster prefill and extended context. | C |
 | [Pomerado/pomerado](https://github.com/Pomerado/pomerado) | Turn any website into an MCP integration your agent can rely on with natural language descriptions. | TypeScript |
 | [SellBird](https://github.com/ethanplusai/sellbird) | Open-source outreach platform running inside agents that finds companies, verifies emails, writes personal cold email, and handles replies. | TypeScript |
+| [anarlog](https://github.com/fastrepl/anarlog) | Local-first AI notepad for private meetings with local SQLite and BYOK; native Rust/GPUI alternative to Granola. | Rust |
+| [rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Fast, native Microsoft Teams chat client. | Rust |
 
 ## RAG & Knowledge Graphs
 
@@ -698,6 +710,7 @@ Tools for retrieval-augmented generation and knowledge graph management.
 | [Volland/rdf-lean](https://github.com/Volland/rdf-lean) | Native RDF 1.1 model and entailment semantics in Lean 4 with verified certificate checker and Elpi search. | Lean |
 | [rete](https://github.com/caviri/rete) | Put an RDF graph in one file and query it with SPARQL over HTTP range requests without a database server. | Rust |
 | [SelfGraph](https://github.com/hydra-db/selfgraph) | Build versioned knowledge graphs for AI agents with any graph database in Python and TypeScript | Python |
+| [ontology-anything](https://github.com/gogoymh/ontology-anything) | Turn any data (text, PDF, Office, images, audio, video) into a verified, schema-grounded ontology with provenance. Stateless Rust CLI, HTTP & gRPC engine. | Rust |
 
 ## Security, Privacy & Pentesting
 
@@ -740,6 +753,10 @@ AI-powered security tools, PII anonymization, and penetration testing frameworks
 | [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents — from app behavior down to native binaries, via MCP | TypeScript |
 | [airgap-re](https://github.com/NEO849/airgap-re) | Security-first reverse-engineering MCP server for untrusted binaries analyzed in no-network bubblewrap chamber. Never executed, isolation proven in CI. | Python |
 | [Stroq](https://github.com/AGGIB/Stroq) | Find known secrets in AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks. Open source, no telemetry. | TypeScript |
+| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials across git history and live sources. | Go |
+| [zword](https://github.com/sai2fast/zword) | Reverse engineering engine built for AI agents that decompiles whole binaries in seconds, with every answer backed by the original bytes. | Rust |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous hacking agent for red team operations. | Python |
+| [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection rules, IOCs, and randomized cloud decoys for AI agent attack frameworks, in KQL, Sigma, Suricata, Zeek, YARA, and more. | Python |
 
 ## UI/UX & Design Tools
 
@@ -771,6 +788,7 @@ Tools for design, prototyping, and UI/UX workflows.
 | [LivLiv Player](https://github.com/livliv-dev/player) | Lightweight 2.5D character player for the web with lip sync and webcam face tracking | JavaScript |
 | [Pixel Path](https://github.com/jonwheatley/pixel-path) | Turn any two places into pixel-art fly-through of real roads with OpenStreetMap data | JavaScript |
 | [Yomiyasu](https://github.com/nanaism/yomiyasu) | AI skill for refining AI-generated Japanese into natural Japanese for technical documents | Markdown |
+| [sculta](https://github.com/wrong-nebula/sculta) | 1.2 MB pure-Rust 3D modeling engine for AI agents; headless-Blender alternative with B-rep modeling, CLI, and MCP server. | Rust |
 
 ## Voice & Audio AI
 
@@ -798,6 +816,8 @@ Tools for voice synthesis, audio AI, and speech processing.
 | [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | Privacy-first, cross-platform voice-to-text dictation with local and cloud models (BYOK) | JavaScript |
 | [SubVox](https://github.com/joeblau/subvox) | macOS prototype testing silent speech recognition from AirPods Pro head-motion data | Swift |
 | [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | Vietnamese TTS with instant voice cloning and real-time CPU inference at 48kHz | Python |
+| [freefall](https://github.com/walidboulanouar/freefall) | Open-source alternative to OpenAI Skydive — voice + screen agent for macOS that works with any model. | Python |
+| [opensky](https://github.com/saadkamal/opensky) | Open-source alternative to OpenAI Skydive for macOS, Windows, and Linux; control your desktop by voice or text with ChatGPT, Gemini Live, or offline Ollama + Whisper. | JavaScript |
 
 ## Video & Media Generation
 
@@ -841,6 +861,7 @@ Frameworks and platforms for building modern web applications and commerce.
 | [open-slide](https://github.com/1weiho/open-slide) | A slide framework built for agents | TypeScript |
 | [here.now](https://here.now/) | Instant static web hosting for agents — publish any file or folder to a live URL, no account needed | SaaS |
 | [Kitesurf](https://github.com/cloudflare/kitesurf) | Experimental browser engine running on Cloudflare Workers that parses HTML, applies CSS, runs JavaScript, and renders without Chrome. | Rust |
+| [rune](https://github.com/anomalyco/rune) | Native UI framework in Rust. | Rust |
 
 ---
 
@@ -892,6 +913,7 @@ Collections de skills IA spécialisés dans la paperasse, comptabilité, fiscali
 | [awesome-python](https://github.com/vinta/awesome-python) | The definitive curated list of Python frameworks, libraries, and software | Markdown |
 | [awesome-jev-tools](https://github.com/v-modal/awesome-jev-tools) | Curated list of tools built for Jev, TypeSafe AI's System One model for typed decisions | Markdown |
 | [awesome-jev](https://github.com/yibie/awesome-jev) | Curated list of public projects and discussions built on Jev typed decision model | Markdown |
+| [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | Adds an OCR text layer to scanned PDF files so they become searchable. | Python |
 
 ---
 
@@ -985,6 +1007,8 @@ Tools related to data & open data.
 | [8rank/iKnow](https://github.com/8rank/iKnow) | Visualize Apple's IntelligencePlatform knowledge graph about you: who you know, relationships, and inferences. | Python |
 | [Jane Street Agent Skills](https://github.com/janestreet/agent_skills) | Agent skills collection from Jane Street, including Socratic tutoring methodology | Markdown |
 | [Scenario Labs Skills](https://github.com/scenario-labs/skills) | Reusable agent skills library for game and creative workflows | Various |
+| [blender-anything](https://github.com/TiElixir/blender-anything) | Agent skill that reconstructs real-world places in Blender at real scale from phone video, measuring first and labeling guesses. | Python |
+| [agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | JavaScript |
 
 ## Computer Vision
 
@@ -1009,6 +1033,7 @@ Tools related to data & open data.
 | [worktrunk](https://github.com/max-sixty/worktrunk) | CLI for Git worktree management, designed for parallel AI agent workflows | Rust |
 | [GitButler](https://github.com/gitbutlerapp/gitbutler) | Git version control client backed by Tauri/Rust/Svelte | Rust |
 | [git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) | GitHub Action that automatically commits and pushes changed files for the 80% use case | Shell |
+| [sem](https://github.com/Ataraxy-Labs/sem) | Semantic version control with entity-level diffs, blame, and impact analysis on top of git for 28 languages via tree-sitter. Built for coding agents. | Rust |
 
 ## LLM Inference & Compute
 

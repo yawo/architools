@@ -1,3 +1,22 @@
+## 2026-12-20
+- **23:35** — Added 24 new tools from newtools.md across 15 categories (33 URLs processed, 9 skipped: duplicates)
+  - **Academic & Research**: GeoNeMo
+  - **Agent Runtimes & Frameworks**: NOCA
+  - **Agent Skills**: blender-anything, agent-skills
+  - **AI Coding Assistants & Harnesses**: code-proof, nanolize
+  - **Databases & Vector Stores**: Cube, Unity Catalog
+  - **Developer Tools & CLI**: rscode, WireMock
+  - **Developer Utilities**: OCRmyPDF
+  - **Git & Version Control**: sem
+  - **Model Context Protocol (MCP)**: mcp-grafana, mcp-for-blender
+  - **Productivity & Workflow**: anarlog, rusty-teams
+  - **RAG & Knowledge Graphs**: ontology-anything
+  - **Security, Privacy & Pentesting**: TruffleHog, zword, Decepticon, agentic-attack-detections
+  - **UI/UX & Design Tools**: sculta
+  - **Voice & Audio AI**: freefall, opensky
+  - **Web & App Frameworks**: rune
+  - Skipped duplicates: fast-anything, rust-anything, RAG-Anything, GeoLibre, monty, codekb, nod, ontobricks, LightRAG
+
 ## 2026-12-02
 - **13:45** — Added 43 new tools from next.md batch 8 across 20 categories (50 URLs processed, 7 skipped: duplicates)
   - **Academic & Research**: OpenAI Math
